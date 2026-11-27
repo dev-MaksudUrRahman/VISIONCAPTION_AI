@@ -1,0 +1,6 @@
+{
+  "name": "VisionCaption AI",
+  "description": "Secure, production-ready AI image understanding, captioning, accessibility, and visual analysis SaaS platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
